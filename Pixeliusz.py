@@ -1,11 +1,7 @@
 import itertools
 import json
 import os
-import sys
-import threading
-import time
-import urllib.error
-import urllib.request
+\\komentarz
 
 MODEL = "llama3.2"  # Zmień na nazwę modelu, który masz w Ollama
 OLLAMA_URL = "http://localhost:11434/api/chat"
